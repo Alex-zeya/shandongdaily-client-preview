@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#f4efe6"/>
+  <rect x="140" y="150" width="1320" height="700" rx="22" fill="#b82f29"/>
+  <path d="M320 320h360v360H320zM720 320h360v360H720zM1120 320h180v360h-180z" fill="#f4efe6" opacity=".92"/>
+  <path d="M420 430h160v160H420zM820 430h160v160H820z" fill="#0b2f4a"/>
+  <circle cx="1210" cy="510" r="92" fill="#174f73"/>
+  <text x="150" y="110" fill="#0b2f4a" font-family="Arial, sans-serif" font-size="66" font-weight="700">HI-CUBE 手造体验</text>
+</svg>

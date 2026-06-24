@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#eaf0e4"/>
+  <path d="M0 700c180-150 380-170 600-80s460 80 1000-90v470H0Z" fill="#0b2f4a"/>
+  <path d="M240 520c120-160 260-240 430-240 210 0 350 120 470 300" fill="none" stroke="#174f73" stroke-width="70" stroke-linecap="round"/>
+  <circle cx="650" cy="430" r="90" fill="#f4efe6"/>
+  <circle cx="980" cy="470" r="70" fill="#c9362e"/>
+  <text x="110" y="150" fill="#0b2f4a" font-family="Arial, sans-serif" font-size="70" font-weight="700">沂南城市品牌</text>
+</svg>

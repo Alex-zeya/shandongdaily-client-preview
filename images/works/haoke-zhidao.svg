@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#e8f2f2"/>
+  <path d="M0 720c260-120 520-120 780-10s520 120 820-20v310H0Z" fill="#174f73" opacity=".92"/>
+  <path d="M180 610h220v250H180zM480 540h150v320H480zM690 590h190v270H690zM960 510h260v350H960z" fill="#f4efe6"/>
+  <circle cx="1260" cy="250" r="120" fill="#c9362e" opacity=".82"/>
+  <path d="M110 300c180-120 340-150 520-80s350 80 560-40" fill="none" stroke="#0b2f4a" stroke-width="28" stroke-linecap="round"/>
+  <text x="110" y="170" fill="#0b2f4a" font-family="Arial, sans-serif" font-size="72" font-weight="700">好客之道</text>
+</svg>
