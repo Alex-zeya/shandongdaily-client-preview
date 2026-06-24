@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#dfe8de"/>
+  <path d="M220 230h1160v590H220z" fill="#0b2f4a"/>
+  <path d="M310 320h360v410H310zM720 320h260v410H720zM1030 320h260v410h-260z" fill="#f4efe6"/>
+  <path d="M260 190h1080l-90-90H350Z" fill="#174f73"/>
+  <circle cx="1130" cy="520" r="86" fill="#c9362e"/>
+  <text x="100" y="130" fill="#0b2f4a" font-family="Arial, sans-serif" font-size="70" font-weight="700">兴安领创</text>
+</svg>

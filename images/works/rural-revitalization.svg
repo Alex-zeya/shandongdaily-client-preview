@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#edf1e7"/>
+  <path d="M0 690c260-150 470-140 700-30s450 80 900-90v430H0Z" fill="#174f73"/>
+  <path d="M320 570 520 360l210 210v230H320Z" fill="#f4efe6"/>
+  <path d="M870 530 1030 380l180 150v270H870Z" fill="#f4efe6"/>
+  <circle cx="1170" cy="260" r="94" fill="#c9362e"/>
+  <path d="M130 770h1340" stroke="#0b2f4a" stroke-width="26"/>
+  <text x="110" y="150" fill="#0b2f4a" font-family="Arial, sans-serif" font-size="70" font-weight="700">乡村振兴</text>
+</svg>

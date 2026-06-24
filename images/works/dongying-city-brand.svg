@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#edf3f4"/>
+  <path d="M0 660c220-80 380-60 560 0 260 86 530 94 1040-90v430H0Z" fill="#174f73"/>
+  <path d="M260 260h220v420H260zM550 380h160v300H550zM780 210h260v470H780zM1110 330h220v350h-220z" fill="#f4efe6"/>
+  <path d="M180 760h1240" stroke="#c9362e" stroke-width="28" stroke-linecap="round"/>
+  <text x="110" y="150" fill="#0b2f4a" font-family="Arial, sans-serif" font-size="70" font-weight="700">东营城市品牌</text>
+</svg>

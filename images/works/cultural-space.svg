@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#eef0ed"/>
+  <path d="M250 220h1100v620H250z" fill="#f4efe6" stroke="#0b2f4a" stroke-width="28"/>
+  <path d="M360 340h280v360H360zM720 340h190v360H720zM990 340h250v360H990z" fill="#174f73"/>
+  <path d="M435 435h130v170H435zM1045 425h140v180h-140z" fill="#c9362e"/>
+  <text x="110" y="150" fill="#0b2f4a" font-family="Arial, sans-serif" font-size="70" font-weight="700">文化空间运营</text>
+</svg>
